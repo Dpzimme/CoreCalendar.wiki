@@ -9,7 +9,7 @@ The project is a small example of my coding, and could easily be expanded to inc
 
 Future projects will be implemented in some of the Javascript Frameworks, either Angular 10 and / or React. An AWS version is also in the works.
 
-Note this project is missing Azure Credentials due as this would be a security breach. If you want to see a working version of this, please
+Note this project is missing Azure Credentials as this would be a security breach. If you want to see a working version of this in cloud, please
 feel free to contact me at danzimmerman@sbcglobal.net
 
 Dan Zimmerman
