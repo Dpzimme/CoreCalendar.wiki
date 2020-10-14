@@ -14,5 +14,5 @@ feel free to contact me at danzimmerman@sbcglobal.net
 
 Dan Zimmerman
   
-Core Calendar:
+Core Calendar screen shots:
     https://github.com/Dpzimme/CoreCalendar/blob/master/CalendarImages1.png
